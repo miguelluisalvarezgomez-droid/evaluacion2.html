@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+/* 1. Header con Flexbox y Degradado */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: linear-gradient(90deg, #4b2c20, #6f4e37);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 2. Hero con Imagen y Flexbox */
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #d4a373;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* 3. Beneficios con Flexbox y Degradado Distinto */
+.beneficios {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 5%;
+    background: linear-gradient(135deg, #2c1e1a, #4b2c20);
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* 4. Experiencia con Flexbox y Degradado */
+.experiencia {
+    display: flex;
+    align-items: center;
+    padding: 60px 5%;
+    background: linear-gradient(to right, #6f4e37, #8b5e3c);
+}
+
+.exp-item,
+.exp-img-container {
+    flex: 1;
+    padding: 20px;
+}
+
+.exp-img-container img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* 5. CTA con Flexbox y Degradado Llamativo */
+.cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 5%;
+    background: linear-gradient(45deg, #d4a373, #faedcd);
+    color: #4b2c20;
+}
+
+.btn-cta {
+    margin-top: 20px;
+    padding: 15px 40px;
+    background: #4b2c20;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+}
+
+/* 6. Footer con Degradado */
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    background: linear-gradient(0deg, #1a1a1a, #333);
+    font-size: 0.9rem;
+}
